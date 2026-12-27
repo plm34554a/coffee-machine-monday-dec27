@@ -1,8 +1,8 @@
-# Coffee Machine Monday
+# coffee-machine-monday-dec27
 
-![Python](https://img.shields.io/badge/python-3.13-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
-![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
+[![make.fun · u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268](https://make.fun/badge/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268.svg)](https://make.fun/bounty/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268?utm_source=github&utm_medium=readme&utm_campaign=u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268)
+[![rank](https://make.fun/badge/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268/plm34554a/coffee-machine-monday-dec27/rank.svg)](https://make.fun/bounty/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268)
+[![reward](https://make.fun/badge/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268/plm34554a/coffee-machine-monday-dec27/reward.svg)](https://make.fun/bounty/u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268?utm_source=github&utm_medium=readme&utm_campaign=u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268)
 
 A tiny pure-stdlib Python program that writes one line — a coffee
 machine's own-voice excuse for being slow on a Monday morning — to
